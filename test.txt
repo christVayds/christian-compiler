@@ -1,0 +1,24 @@
+# this is comment
+# no function or smth
+
+print("hello world");
+int num = 10;
+str name = "christian vaydal";
+bool studying = true;
+str game[5] = {
+  "back in time", "tetris", "cavecraft", "home"
+};
+
+# example of a program
+main:
+  print(name);
+  local c = num *2;
+  goto loop;
+
+loop:
+  print("loop hehe");
+  if num < 0 {goto man;}
+  goto sayHi;
+
+sayHi:
+  print("say hi");

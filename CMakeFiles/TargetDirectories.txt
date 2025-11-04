@@ -1,0 +1,3 @@
+/home/christian/Desktop/Projects/christian/CMakeFiles/christian.dir
+/home/christian/Desktop/Projects/christian/CMakeFiles/edit_cache.dir
+/home/christian/Desktop/Projects/christian/CMakeFiles/rebuild_cache.dir
